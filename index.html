@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Lanii</title>
+    <link rel="stylesheet" href="hbd.css">
+</head>
+<body>
+    <audio id="birthdayMusic" loop>
+        <source src="mon.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="rainCanvas"></canvas>
+
+    <div id="start-overlay">
+        <button id="btnStart">Kamuu pasti kepo... klik aja ✨</button>
+    </div>
+
+    <!-- SEKSI 1: COUNTDOWN & JUDUL BESAR -->
+    <div id="section1" class="section hidden">
+        <div id="countdown">3</div>
+        <!-- Judul diperbesar dengan animasi glitch -->
+        <h1 id="greeting" class="hidden animate-title">
+            HAPPY BIRTHDAY <br> 
+            <span class="name-highlight">TO LANII CANTIK</span>
+        </h1>
+    </div>
+
+    <!-- SEKSI 2: BUKU -->
+    <div id="section2" class="section hidden">
+        <div class="message-top">Hati-hati saat membuka halaman. Kandungan gula di dalamnya terlalu tinggi. 💖</div>
+        <div class="book" id="book">
+            <div class="paper" style="z-index: 5;">
+                <div class="front"><h3>For You Lanii 💖</h3></div>
+                <div class="back"><img src="foto 1.jpeg"></div>
+            </div>
+            <div class="paper" style="z-index: 4;">
+                <div class="front"><img src="foto 2.jpeg"></div>
+                <div class="back"><img src="foto 3.jpeg"></div>
+            </div>
+            <div class="paper" style="z-index: 3;">
+                <div class="front"><img src="foto 4.jpeg"></div>
+                <div class="back"><h3>Katanya sih buku sejarah, tapi isinya kok masa depan aku semua ya? Coba buka deh... ✨</h3></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEKSI 3: LOVE & LONGTEXT OPSI 1 -->
+    <div id="section3" class="section hidden">
+        <div class="final-container">
+            <div class="love-container">
+                <svg class="heart-svg" viewBox="0 0 600 600">
+                    <path id="heart-path" d="M300,150 C300,150 250,50 150,50 C50,50 50,200 50,200 C50,300 300,500 300,500 C300,500 550,300 550,200 C550,200 550,50 450,50 C350,50 300,150 300,150 Z" />
+                </svg>
+                <div class="photo-center">
+                    <img src="fotbar.jpeg">
+                </div>
+            </div>
+
+            <!-- Wadah Scroll Teks Opsi 1 -->
+            <div class="scroll-text-container">
+                <div class="scroll-content">
+                    <h2>Selamat Ulang Tahun, Lanii.</h2>
+                    <p>Sebenarnya tidak banyak yang ingin aku minta hari ini, selain berharap agar kamu selalu merasa cukup dan bahagia dengan dirimu sendiri. Terima kasih sudah mengizinkan aku menjadi bagian dari perjalananmu sejauh ini.</p>
+                    <p>Aku sangat bersyukur atas caramu memandang dunia, caramu menghadapi tantangan, dan caramu memperlakukanku dengan begitu baik. Kehadiranmu bukan cuma sekadar status buatku, tapi jadi alasan kenapa aku ingin terus belajar jadi orang yang lebih baik setiap harinya.</p>
+                    <p>Stay happy, stay you. Aku di sini, selalu bangga memilikimu.</p>
+                    <div class="final-signature">I Love You, 💖</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
